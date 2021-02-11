@@ -23,7 +23,7 @@ unzip master.zip
 mv ./pureline-master ./pureline
 ```
 
-## Powerline fonts
+## Powerline Fonts
 
 PureLine can use special glyphs to get the arrow effect and some segments use can use custom symbols. This requires having either a symbol font or a patched font installed in the system. Your terminal emulator must also be configured to use a patched fonts
 
