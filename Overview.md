@@ -33,3 +33,6 @@ PureLine comes fully loaded with segments for:
   * Virtual Env: Show the current python env environment name
 
 ## Screenshots
+
+![Default install](Screenshots/screen1.png)
+![Default Install](Screenshots/screen1.png?raw=true "PureLine Bash PS1: Default install")                                                                                                                                                      ![Battery and Git Segments](/Screenshots/screen2.png?raw=true "PureLine Bash PS1: Battery and Git Segments")                                                                                                                                    ![Time and Python Virtual Segments](/Screenshots/screen3.png?raw=true "PureLine Bash PS1: Time and Python Virtual Segments")                                                                                                                                                                                                                                            ![Jobs and Prompt Segments](/Screenshots/screen4.png?raw=true "PureLine Bash PS1: Jobs and Prompt Segments")                                                                                                                                    ![SSH Segment](/Screenshots/screen6.png?raw=true "PureLine Bash PS1: SSH Segment")
