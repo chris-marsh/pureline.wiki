@@ -44,4 +44,5 @@ PureLine comes fully loaded with segments for:
 
 ![SSH segment](https://user-images.githubusercontent.com/10662234/107646021-62d28480-6c71-11eb-8b2f-d8a144dbdf1a.png)
 
-![Duration segment](https://user-images.githubusercontent.com/10662234/107647708-5cdda300-6c73-11eb-9406-f7918f80c8d8.png)
+![Duration and Git segments](https://user-images.githubusercontent.com/10662234/107648912-cc07c700-6c74-11eb-86a0-81e0ad3c41cd.png)
+
