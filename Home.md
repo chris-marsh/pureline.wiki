@@ -2,6 +2,7 @@
 
 * [Overview](Overview)
   * [Features](Overview#Features)
+  * [Segments](Overview#Segments)
   * [Screenshots](Overview#Screenshots)
 
 * [Installation](Installation)
