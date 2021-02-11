@@ -1,7 +1,7 @@
 # Pureline
 
 * [Overview](Overview)
-  * [Features](Overview/Features)
+  * [Features](Overview#Features)
   * Screenshots
 
 * [Installation](Installation)
