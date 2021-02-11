@@ -29,12 +29,14 @@ PureLine comes fully loaded with segments for:
   * Git: Show the current git repository, branch and status
   * Kubernetes: Show the kubernetes context/namespace
   * Screen Session: Show the current screen session name
-  * ssh: Indicate if sn ssh sessions and optionally show host or ip
+  * SSH: Indicate if sn ssh sessions and optionally show host or ip
   * Virtual Env: Show the current python env environment name
 
 ## Screenshots
 
 ![Default Install](https://user-images.githubusercontent.com/10662234/107645912-40406b80-6c71-11eb-9af3-74bf3784e089.png)
+
+![Duration and Git segments](https://user-images.githubusercontent.com/10662234/107648912-cc07c700-6c74-11eb-86a0-81e0ad3c41cd.png)
 
 ![Battery and Git segments](https://user-images.githubusercontent.com/10662234/107645915-40406b80-6c71-11eb-86f8-a73e71b4ebd3.png)
 
@@ -43,6 +45,4 @@ PureLine comes fully loaded with segments for:
 ![Jobs and Prompts segment](https://user-images.githubusercontent.com/10662234/107645920-40d90200-6c71-11eb-9531-c35e29565b9b.png)
 
 ![SSH segment](https://user-images.githubusercontent.com/10662234/107646021-62d28480-6c71-11eb-8b2f-d8a144dbdf1a.png)
-
-![Duration and Git segments](https://user-images.githubusercontent.com/10662234/107648912-cc07c700-6c74-11eb-86a0-81e0ad3c41cd.png)
 
