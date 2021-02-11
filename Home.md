@@ -4,14 +4,14 @@
   * Features
   * Screenshots
 
-* Installation
+* [Installation](Installation)
   * Requirements
   * Install with git clone
   * Install with zip download
   * Powerline Fonts
 
-* Usage
+* [Usage](Usage)
   * Sourcing the prompt
 
-* Developer
+* [Developer](Developer)
   * Writing segments
