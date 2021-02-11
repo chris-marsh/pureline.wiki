@@ -8,14 +8,14 @@
 
 ## Git clone
 
-To install PureLine with git;
+To install PureLine with git:
 
 ```
 $ git clone https://github.com/chris-marsh/pureline.git
 ```
 ## Download zip
 
-To install Pureline by downling the zip file;
+To install Pureline by downling the zip file:
 
 ```
 wget https://github.com/chris-marsh/pureline/archive/master.zip
