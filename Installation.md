@@ -34,7 +34,7 @@ You can download PowerLine fonts from https://github.com/Lokaltog/powerline-font
 
 ### Installing The Font
 
-An exmaple to manually install on linux for the current user
+An example to manually install on linux for the current user
 
 ```
 $ mkdir -p ~/.local/share/fonts
