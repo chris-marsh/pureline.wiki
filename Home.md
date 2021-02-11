@@ -6,10 +6,10 @@
   * [Screenshots](Overview#Screenshots)
 
 * [Installation](Installation)
-  * Requirements
-  * Install with git clone
-  * Install with zip download
-  * Powerline Fonts
+  * [Requirements](Installation#Requirements)
+  * [Git clone](Installation#Git-Clone)
+  * [Zip Download](Installation#Zip-Download)
+  * [Powerline Fonts](Installation#Powerline-Fonts)
 
 * [Usage](Usage)
   * Sourcing the prompt
