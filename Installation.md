@@ -13,7 +13,7 @@ To install PureLine with git:
 ```
 $ git clone https://github.com/chris-marsh/pureline.git
 ```
-## Download zip
+## Zip Download
 
 To install Pureline by downling the zip file:
 
