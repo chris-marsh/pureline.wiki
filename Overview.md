@@ -34,5 +34,12 @@ PureLine comes fully loaded with segments for:
 
 ## Screenshots
 
-![Default install](Screenshots/screen1.png)
-![Default Install](Screenshots/screen1.png?raw=true "PureLine Bash PS1: Default install")                                                                                                                                                      ![Battery and Git Segments](/Screenshots/screen2.png?raw=true "PureLine Bash PS1: Battery and Git Segments")                                                                                                                                    ![Time and Python Virtual Segments](/Screenshots/screen3.png?raw=true "PureLine Bash PS1: Time and Python Virtual Segments")                                                                                                                                                                                                                                            ![Jobs and Prompt Segments](/Screenshots/screen4.png?raw=true "PureLine Bash PS1: Jobs and Prompt Segments")                                                                                                                                    ![SSH Segment](/Screenshots/screen6.png?raw=true "PureLine Bash PS1: SSH Segment")
+![Default Install](https://user-images.githubusercontent.com/10662234/107645912-40406b80-6c71-11eb-9af3-74bf3784e089.png)
+
+![Battery and Git segments](https://user-images.githubusercontent.com/10662234/107645915-40406b80-6c71-11eb-86f8-a73e71b4ebd3.png)
+
+![Time and Python Env segment](https://user-images.githubusercontent.com/10662234/107645917-40d90200-6c71-11eb-9c14-073704c4d8ad.png)
+
+![Jobs and Prompts segment](https://user-images.githubusercontent.com/10662234/107645920-40d90200-6c71-11eb-9531-c35e29565b9b.png)
+
+![screen6](https://user-images.githubusercontent.com/10662234/107646021-62d28480-6c71-11eb-8b2f-d8a144dbdf1a.png)
