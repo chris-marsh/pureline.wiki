@@ -2,7 +2,7 @@
 
 * [Overview](Overview)
   * [Features](Overview#Features)
-  * Screenshots
+  * [Screenshots](Overview#Screenshots)
 
 * [Installation](Installation)
   * Requirements
