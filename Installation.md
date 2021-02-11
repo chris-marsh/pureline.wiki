@@ -39,7 +39,7 @@ An exmaple to manually install on linux for the current user
 ```
 $ mkdir -p ~/.local/share/fonts
 $ cd ~/.local/share/fonts
-$ wget https://github.com/powerline/fonts/blob/master/Hack/Hack-Regular.ttf
+$ wget https://github.com/powerline/fonts/raw/master/Hack/Hack-Regular.ttf
 $ mkfontdir; mkfontscale; fc-cache -vf
 ```
 
