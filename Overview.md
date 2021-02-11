@@ -42,4 +42,6 @@ PureLine comes fully loaded with segments for:
 
 ![Jobs and Prompts segment](https://user-images.githubusercontent.com/10662234/107645920-40d90200-6c71-11eb-9531-c35e29565b9b.png)
 
-![screen6](https://user-images.githubusercontent.com/10662234/107646021-62d28480-6c71-11eb-8b2f-d8a144dbdf1a.png)
+![SSH segment](https://user-images.githubusercontent.com/10662234/107646021-62d28480-6c71-11eb-8b2f-d8a144dbdf1a.png)
+
+![Duration segment](https://user-images.githubusercontent.com/10662234/107647708-5cdda300-6c73-11eb-9406-f7918f80c8d8.png)
