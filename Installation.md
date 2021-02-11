@@ -40,7 +40,7 @@ An exmaple to manually install on linux for the current user
 $ mkdir -p ~/.local/share/fonts
 $ cd ~/.local/share/fonts
 $ wget https://github.com/powerline/fonts/raw/master/Hack/Hack-Regular.ttf
-$ mkfontdir; mkfontscale; fc-cache -vf
+$ mkfontdir; mkfontscale; fc-cache -vf # these commands may not be needed but do no harm :)
 ```
 
 Alternatively you may find Powerline fonts in your Linux distributions package manager.
