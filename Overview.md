@@ -14,23 +14,23 @@ Pureline was inspired by [Bash-Powerline-Shell](https://github.com/abhijitvallur
 PureLine comes fully loaded with segments for:
 
 * Built-in segments
-  * Time: shows the current time
-  * User: can show user name, host or ip information
-  * Path: shows the current working directory, either current directory, full path or trimmed
-  * Background Jobs: Shows the number of background jobs running
-  * Read-only: indicates if you are in a read only directory
-  * Return code: shows the result of last command
-  * Newline: lets you customize and split your prompt across multiple lines
+    * Time: shows the current time
+    * User: can show user name, host or ip information
+    * Path: shows the current working directory, either current directory, full path or trimmed
+    * Background Jobs: Shows the number of background jobs running
+    * Read-only: indicates if you are in a read only directory
+    * Return code: shows the result of last command
+    * Newline: lets you customize and split your prompt across multiple lines
 * External Segments
-  * AWS Profile: Show the current AWS profile name
-  * Battery: Battery level indicator
-  * Conda Env:Show the current Python Conda environment name
-  * Duration: The time taken for the last command executed
-  * Git: Show the current git repository, branch and status
-  * Kubernetes: Show the kubernetes context/namespace
-  * Screen Session: Show the current screen session name
-  * SSH: Indicate if sn ssh sessions and optionally show host or ip
-  * Virtual Env: Show the current python env environment name
+    * AWS Profile: Show the current AWS profile name
+    * Battery: Battery level indicator
+    * Conda Env:Show the current Python Conda environment name
+    * Duration: The time taken for the last command executed
+    * Git: Show the current git repository, branch and status
+    * Kubernetes: Show the kubernetes context/namespace
+    * Screen Session: Show the current screen session name
+    * SSH: Indicate if sn ssh sessions and optionally show host or ip
+    * Virtual Env: Show the current python env environment name
 
 ## Screenshots
 
