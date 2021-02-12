@@ -1,7 +1,7 @@
-* [Overview](Overview)
-  * [Features](Overview#Features)
-  * [Segments](Overview#Segments)
-  * [Screenshots](Overview#Screenshots)
+* [Pureline](Home)
+  * [Features](Home#Features)
+  * [Segments](Home#Segments)
+  * [Screenshots](Home#Screenshots)
 
 * [Installation](Installation)
   * [Requirements](Installation#Requirements)
