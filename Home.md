@@ -1,4 +1,4 @@
-# Overview
+# PureLine
 
 A simple but powerful [Powerline](https://github.com/Lokaltog/vim-powerline) style prompt for the Bash shell written in Bash script. Providing you with information right on the commandline.
 
@@ -30,8 +30,10 @@ PureLine comes fully loaded with segments for:
     * Git: Show the current git repository, branch and status
     * Kubernetes: Show the kubernetes context/namespace
     * Screen Session: Show the current screen session name
-    * SSH: Indicate if sn ssh sessions and optionally show host or ip
+    * SSH: Indicate when in an ssh session and optionally show host or ip
     * Virtual Env: Show the current python env environment name
+  
+  Some segments are built-in to PureLine and others are provided as plugins - but to use them you don't need to know which. Just fire up PureLine with your config and your good to go.
 
 ## Screenshots
 
@@ -47,3 +49,4 @@ PureLine comes fully loaded with segments for:
 
 ![SSH segment](https://user-images.githubusercontent.com/10662234/107646021-62d28480-6c71-11eb-8b2f-d8a144dbdf1a.png)
 
+[<< __Pureline__](Home#Powerline)  |  [__Installation >>__](Installation)
