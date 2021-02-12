@@ -1,6 +1,6 @@
-[Home]
-[Overview]
-[Installation]
-[Usage]
-[Configuration]
-[Developer]
+* [Home](Home)
+* [Overview](Overview)
+* [Installation](Installation)
+* [Usage](Usage)
+* [Configuration](Configuration)
+* [Developer](Developer)
