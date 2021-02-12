@@ -6,6 +6,8 @@
 * Git (optional if installing by git clone)
 * Powerline fonts (optional but looks good)
 
+PureLine can be installed by either git or zip download.
+
 ## Git clone
 
 To install PureLine with git:

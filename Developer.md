@@ -1,1 +1,3 @@
 # Developer
+
+## Writing segments
