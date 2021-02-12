@@ -21,6 +21,7 @@ PureLine comes fully loaded with segments for:
     * Read-only: indicates if you are in a read only directory
     * Return code: shows the result of last command
     * Newline: lets you customize and split your prompt across multiple lines
+    * Prompt: command prompt indicating normal user or root
 * External Segments
     * AWS Profile: Show the current AWS profile name
     * Battery: Battery level indicator

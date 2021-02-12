@@ -1,1 +1,7 @@
 # Configuration
+
+## Segments
+
+## Colors
+
+## Symbols
