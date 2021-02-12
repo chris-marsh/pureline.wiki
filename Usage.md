@@ -34,3 +34,5 @@ Now you can have PureLine sourced on all your bash sessions by adding the follow
 ```
 source ~/pureline/pureline ~/.config/pureline.conf
 ```
+
+[__<< Installation__](Installation)  |  [__Configuration >>__](Configuration)

@@ -46,3 +46,5 @@ $ mkfontdir; mkfontscale; fc-cache -vf # these commands may not be needed but do
 ```
 
 Alternatively you may find Powerline fonts in your Linux distributions package manager.
+
+[__<< Pureline__](Home)  |  [__Usage >>__](Usage)
