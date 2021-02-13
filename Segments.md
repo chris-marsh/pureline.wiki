@@ -8,10 +8,8 @@ Shows the current time.
 
 ### Options
 
-* PL_TIME_SHOW_SECONDS=true
-  * time format HH:MM:SS
-* PL_TIME_SHOW_SECONDS=false
-  * time format HH:MM
+* PL_TIME_SHOW_SECONDS=true|false
+  * time format HH:MM:SS or HH:MM
 
 Add to config file with:
 ```
@@ -29,10 +27,10 @@ Show the user name with an option to show the hostname or (IP address)
 
 ### Options
 
-* PL_USER_SHOW_HOST=true
+* PL_USER_SHOW_HOST=true|false
   * 'username' or 'username@hostname'
-* PL_USER_USE_IP=false
-  * 'username@127.0.0.1'
+* PL_USER_USE_IP=true|false
+  * 'username' or 'username@127.0.0.1'
 
 Add to your config file:
 ```
@@ -51,12 +49,10 @@ Show the current directory.
 
 ### Options
 
-* PL_PATH_TRIM=0
-  * Full path
-* PL_PATH_TRIM=1
-  * Current,path
 * PL_PATH_TRIM=n
-  * Trim the path, 'n' being the number of trailing directories to retain 
+  * n=0 show the full path: eg ```/usr/share/sounds/alsa/free```
+  * n=1 show the current directory: eg ```free```
+  * n=2+ Trim the path, 'n' being the number of trailing directories to retain: eg ```.../alsa/free```
 
 Add to the config file:
 ```
@@ -126,18 +122,18 @@ A simple prompt which indicates a normal or root user.
 
 ### Options
 
-* PL_PROMPT_ROOT_FG=White
+* PL_PROMPT_ROOT_FG=fgcolor
   * Color when user is root
-* PL_PROMPT_ROOT_BG=Red
+* PL_PROMPT_ROOT_BG=bgcolor
   * Background color when user is root
 
 Add to the config file:
 ```
 PL_SEGMENTS+=(
-    'prompt_segment'
+    'prompt_segment background  foreground'
 )
-PL_PROMPT_ROOT_FG=White
-PL_PROMPT_ROOT_BG=Red
+PL_PROMPT_ROOT_FG=fgcolor
+PL_PROMPT_ROOT_BG=bgcolor
 ```
 ---
 ## Battery
@@ -149,7 +145,7 @@ A battery power indicator.
 Add to the config file.
 ```
 PL_SEGMENTS+=(
-    'battery_segment'
+    'battery_segment background  foreground'
 )
 ```
 ---
@@ -162,7 +158,7 @@ Shows the time taken by the last command.
 Add to the config file:
 ```
 PL_SEGMENTS+=(
-    'battery_segment'
+    'battery_segment background  foreground'
 )
 ```
 
@@ -170,6 +166,8 @@ PL_SEGMENTS+=(
 ## Git
 
 Indicates a git repository and its status.
+
+![Git Segment](./images/git_segment.png)
 
 ### Options
 
@@ -193,14 +191,41 @@ Indicates a git repository and its status.
 Add to the config file:
 ```
 PL_SEGMENTS+=(
-    'battery_segment'
+    'git_segment    bgcolor fgcolor'
 )
+PL_GIT_DIRTY_FG=fgcolor
+PL_GIT_DIRTY_BG=bgcolor
+PL_GIT_AHEAD=true
+PL_GIT_MODIFIED=true
+PL_GIT_STAGED=true
+PL_GIT_CONFLICTS=true
+PL_GIT_UNTRACKED=true
+PL_GIT_STASH=true
 ```
-
----
-## Screen Session
 ---
 ## SSH
+
+Indicate an active SSH session.
+
+![SSH Segment](./images/ssh_segment.jpg)
+
+### Options
+
+* PL_SSH_SHOW_HOST=true|false
+  * if true show the host name, if false show symbol only
+* PL_SSH_USE_IP=true|false
+  * if true show the IP address instead of the host name
+
+Add to the config file:
+```
+PL_SEGMENTS+=(
+  'ssh_segment bgcolor fgcolor'
+)
+PL_SSH_SHOW_HOST=true
+PL_SSH_SHOW_IP=true
+```
+---
+## Screen Session
 ---
 ## Virtual Env
 ---

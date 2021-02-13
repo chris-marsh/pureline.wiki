@@ -23,15 +23,15 @@ PureLine comes fully loaded with segments for:
     * Newline: lets you customize and split your prompt across multiple lines
     * Prompt: command prompt indicating normal user or root
 * External Segments
-    * AWS Profile: Show the current AWS profile name
     * Battery: Battery level indicator
-    * Conda Env:Show the current Python Conda environment name
     * Duration: The time taken for the last command executed
     * Git: Show the current git repository, branch and status
-    * Kubernetes: Show the kubernetes context/namespace
-    * Screen Session: Show the current screen session name
     * SSH: Indicate when in an ssh session and optionally show host or ip
+    * Screen Session: Show the current screen session name
     * Virtual Env: Show the current python env environment name
+    * Conda Env:Show the current Python Conda environment name
+    * AWS Profile: Show the current AWS profile name
+    * Kubernetes: Show the kubernetes context/namespace
   
   Some segments are built-in to PureLine and others are provided as plugins - but to use them you don't need to know which. Just fire up PureLine with your config and your good to go.
 
