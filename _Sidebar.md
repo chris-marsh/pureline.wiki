@@ -26,8 +26,8 @@
     * [Git](Segments#Git)
     * [SSH](Segments#SSH)
     * [Screen Session](Segments#Screen-Session)
-    * [Virtual Env](Segments#Virtual-Env)
-    * [Conda Enc](Segments#Conda-Env)
+    * [Python Virtual Env](Segments#Python-Virtual-Env)
+    * [Python Conda Enc](Segments#Python-Conda-Env)
     * [Kubernetes](Segments#Kubernetes)
     * [AWS Profile](Segments#aws-profile)
 

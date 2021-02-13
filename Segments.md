@@ -11,7 +11,7 @@ Shows the current time.
 * PL_TIME_SHOW_SECONDS=true|false
   * time format HH:MM:SS or HH:MM
 
-Add to config file with:
+Add to the config file:
 ```
 PL_SEGMENTS+=(
     'time_segment   bgcolor fgcolor'
@@ -32,7 +32,7 @@ Show the user name with an option to show the hostname or (IP address)
 * PL_USER_USE_IP=true|false
   * 'username' or 'username@127.0.0.1'
 
-Add to your config file:
+Add to the config file:
 ```
 PL_SEGMENTS+=(
     'user_segment   bgcolor fgcolor'
@@ -226,11 +226,67 @@ PL_SSH_SHOW_IP=true
 ```
 ---
 ## Screen Session
+
+Indicate when a screen session is active.
+
+![Screen Segment](./images/screen_segment.png)
+
+Add to the config file:
+```
+PL_SEGMENTS+=(
+  'screen_segment  bgcolor fgcolor'
+)
+```
 ---
-## Virtual Env
+## Python Virtual Env
+
+Shows the name of python virtual environment when active.
+
+![Python Virtual Env](./images/python_segment.png)
+
+Add to the config file:
+```
+PL_SEGMENTS+=(
+  'virtual_env_segment  bgcolor fgcolor'
+)
+```
+
 ---
-## Conda Env
+## Python Conda Env
+
+Shows the name of python conda environment when active.
+
+![Python Conda Env](./images/python_segment.png)
+
+Add to the config file:
+```
+PL_SEGMENTS+=(
+  'conda_env_segment  bgcolor fgcolor'
+)
+```
 ---
 ## Kubernetes
+
+If set, display the Kubernetes context and namespace.
+
+![Kubernetes Segment](./images/kubernetes_segment.png)
+
+Add to the config file:
+```
+PL_SEGMENTS+=(
+  'kubernetes_segment  bgcolor fgcolor'
+)
+```
 ---
 ## AWS Profile
+
+If defined, show the AWS profile name.
+
+![AWS Profile Segment](./images/aws_profile_segment.png)
+
+Add to the config file:
+```
+PL_SEGMENTS+=(
+  'aws_profile_segment  bgcolor fgcolor'
+)
+```
