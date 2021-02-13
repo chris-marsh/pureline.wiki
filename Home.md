@@ -37,16 +37,16 @@ PureLine comes fully loaded with segments for:
 
 ## Screenshots
 
-![Default Install](https://user-images.githubusercontent.com/10662234/107645912-40406b80-6c71-11eb-9af3-74bf3784e089.png)
+![Basic Prompt](./images/screen1.png)
 
-![Duration and Git segments](https://user-images.githubusercontent.com/10662234/107648912-cc07c700-6c74-11eb-86a0-81e0ad3c41cd.png)
+![Duration and Git segments](./images/screen7.png)
 
-![Battery and Git segments](https://user-images.githubusercontent.com/10662234/107645915-40406b80-6c71-11eb-86f8-a73e71b4ebd3.png)
+![Battery and Git segments](./images/screen2.png)
 
-![Time and Python Env segment](https://user-images.githubusercontent.com/10662234/107645917-40d90200-6c71-11eb-9c14-073704c4d8ad.png)
+![Time and Python Env segment](./images/screen3.png)
 
-![Jobs and Prompts segment](https://user-images.githubusercontent.com/10662234/107645920-40d90200-6c71-11eb-9531-c35e29565b9b.png)
+![Jobs and Prompts segment](./images/screen4.png)
 
-![SSH segment](https://user-images.githubusercontent.com/10662234/107646021-62d28480-6c71-11eb-8b2f-d8a144dbdf1a.png)
+![SSH segment](./images/screen6.png)
 
 [<< __Pureline__](Home#Powerline)  |  [__Installation >>__](Installation)
