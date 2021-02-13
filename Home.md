@@ -1,6 +1,5 @@
 # PureLine
-
-![PureLine Logo](./images/logo.png)
+<div style="text-align:center"><img src="https://github.com/chris-marsh/pureline/wiki/images/logo.png" /></div>
 
 A simple but powerful [Powerline](https://github.com/Lokaltog/vim-powerline) style prompt for the Bash shell written in Bash script. Providing you with information right on the commandline.
 
