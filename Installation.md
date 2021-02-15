@@ -20,9 +20,9 @@ $ git clone https://github.com/chris-marsh/pureline.git
 To install Pureline by downling the zip file:
 
 ```
-wget https://github.com/chris-marsh/pureline/archive/master.zip
-unzip master.zip
-mv ./pureline-master ./pureline
+wget https://github.com/chris-marsh/pureline/archive/main.zip
+unzip main.zip
+mv ./pureline-main ./pureline
 ```
 
 ## Powerline Fonts
