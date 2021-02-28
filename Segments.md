@@ -52,7 +52,7 @@ Show the current directory.
 * PL_PATH_TRIM=n
   * n=0 show the full path: eg ```/usr/share/sounds/alsa/free```
   * n=1 show the current directory: eg ```free```
-  * n=2+ Trim the path, 'n' being the number of trailing directories to retain: eg ```.../alsa/free```
+  * n=2+ trim the path, 'n' being the number of trailing directories to retain: eg ```/usr/.../alsa/free```
 
 Add to the config file:
 ```
@@ -65,6 +65,13 @@ PL_PATH_TRIM=3
 ## PWD
 
 Show the current directory with path split into segments
+
+### Options
+
+* PL_PATH_TRIM=n
+  * n=0 show the full path: eg ``` / > usr > share > sounds```
+  * n=1 show the current directory: eg ```sounds```
+  * n=2+ trim the path, n being the number of directories to retain: eg ```... > share > sounds```
 ```
 PL_SEGMENTS+=(
     'pwd_segment     bgcolor fgcolor'
