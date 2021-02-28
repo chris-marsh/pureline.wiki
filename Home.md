@@ -14,24 +14,25 @@ Pureline was inspired by [Bash-Powerline-Shell](https://github.com/abhijitvallur
 PureLine comes fully loaded with segments for:
 
 * Built-in segments
-    * [Time](Segments#Time): shows the current time
-    * [User](Segments#User): can show user name, host or ip information
-    * [Path](Segments#Path): shows the current working directory, either current directory, full path or trimmed
     * [Background Jobs](Segments#Background-Jobs): Shows the number of background jobs running
+    * [Newline](Segments#Newline): lets you customize and split your prompt across multiple lines
+    * [Path](Segments#Path): shows the current working directory, either current directory, full path or trimmed
+    * [Prompt](Segments#Prompt): command prompt indicating normal user or root
     * [Read-only](Segments#Read-only): indicates if you are in a read only directory
     * [Return code](Segments#Return-Code): shows the result of last command
-    * [Newline](Segments#Newline): lets you customize and split your prompt across multiple lines
-    * [Prompt](Segments#Prompt): command prompt indicating normal user or root
+    * [Time](Segments#Time): shows the current time
+    * [User](Segments#User): can show user name, host or ip information
 * External Segments
+    * [AWS Profile](Segments#AWS-Profile): Show the current AWS profile name
     * [Battery](Segments#Battery): Battery level indicator
     * [Duration](Segments#Duration): The time taken for the last command executed
     * [Git](Segments#Git): Show the current git repository, branch and status
-    * [SSH](Segments#SSH): Indicate when in an ssh session and optionally show host or ip
-    * [Screen Session](Segments#Screen-Session): Show the current screen session name
+    * [Kubernetes](Segments#Kubernetes): Show the kubernetes context/namespace
     * [Python Virtual Env](Segments#Python-Virtual-Env): Show the current python env environment name
     * [Python Conda Env](Segments#Python-Conda-Env):Show the current Python Conda environment name
-    * [Kubernetes](Segments#Kubernetes): Show the kubernetes context/namespace
-    * [AWS Profile](Segments#AWS-Profile): Show the current AWS profile name
+    * [PWD](Segments#Pwd): show the current poth/working directory splitting the directories into segments
+    * [Screen Session](Segments#Screen-Session): Show the current screen session name
+    * [SSH](Segments#SSH): Indicate when in an ssh session and optionally show host or ip
   
   Some segments are built-in to PureLine and others are provided as plugins - but to use them you don't need to know which. Just fire up PureLine with your config and your good to go.
 

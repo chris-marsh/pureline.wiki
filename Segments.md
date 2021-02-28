@@ -62,6 +62,15 @@ PL_SEGMENTS+=(
 PL_PATH_TRIM=3
 ```
 ---
+## PWD
+
+Show the current directory with path split into segments
+```
+PL_SEGMENTS+=(
+    'pwd_segment     bgcolor fgcolor'
+)
+```
+---
 ## Background Jobs
 
 Shows the number of running background jobs.
@@ -175,32 +184,17 @@ Indicates a git repository and its status.
   * Foreground color when repository is modified
 * PL_GIT_DIRTY_BG=bgcolor
   * Background color when repository is modified
-* PL_GIT_AHEAD=true
-  * Optional segment to show when the repository is ahead or behind
-* PL_GIT_MODIFIED=true
-  * Optional segment to Show number of modified files
-* PL_GIT_STAGED=true
-  * Optional segment to show number of staged files
-* PL_GIT_CONFLICTS=true
-  * Optional segment to show number of conflicts
-* PL_GIT_UNTRACKED=true
-  * Optional segment to show number of untracked files
-* PL_GIT_STASH=true
-  * Optional segment to show number of stashed changes
+* PL_GIT_SHOW_STATUS
+  * Display Modified,Added,Staged,etc
 
 Add to the config file:
 ```
 PL_SEGMENTS+=(
-    'git_segment    bgcolor fgcolor'
+    'git_segment    background foreground'
 )
 PL_GIT_DIRTY_FG=fgcolor
 PL_GIT_DIRTY_BG=bgcolor
-PL_GIT_AHEAD=true
-PL_GIT_MODIFIED=true
-PL_GIT_STAGED=true
-PL_GIT_CONFLICTS=true
-PL_GIT_UNTRACKED=true
-PL_GIT_STASH=true
+PL_GIT_SHOW_STATUS=true
 ```
 ---
 ## SSH
