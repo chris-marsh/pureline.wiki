@@ -4,6 +4,8 @@ A simple but powerful [Powerline](https://github.com/Lokaltog/vim-powerline) sty
 
 Pureline was inspired by [Bash-Powerline-Shell](https://github.com/abhijitvalluri/bash-powerline-shell) and is designed to make configuration easy, using 256 color, RGB colors or just the basic terminal colors - allowing colors to be set by the terminal (eg Xresources or profiles).
 
+![Slash Style](./images/slash-style.jpg)
+
 ## Features
 
 * Extensible and feature rich written in bash script. Pureline uses bash script v4 and needs no other external dependencies. Just download and source the script to get going. You can extend the features for personal use or contributing to PureLine.
