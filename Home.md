@@ -6,8 +6,9 @@ Pureline was inspired by [Bash-Powerline-Shell](https://github.com/abhijitvallur
 
 ![Slash Style](./images/slash-style.jpg)
 ![Classic Style](./images/classic-style.jpg)
+![Reslash Style](./images/reslash-style.jpg)
 
-## Featuress
+## Features
 
 * Extensible and feature rich written in bash script. Pureline uses bash script v4 and needs no other external dependencies. Just download and source the script to get going. You can extend the features for personal use or contributing to PureLine.
 * Configuration and custom color schemes are all done with bash script and easy to follow examples are included.
