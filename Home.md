@@ -5,6 +5,7 @@ A simple but powerful [Powerline](https://github.com/Lokaltog/vim-powerline) sty
 Pureline was inspired by [Bash-Powerline-Shell](https://github.com/abhijitvalluri/bash-powerline-shell) and is designed to make configuration easy, using 256 color, RGB colors or just the basic terminal colors - allowing colors to be set by the terminal (eg Xresources or profiles).
 
 ![Slash Style](./images/slash-style.jpg)
+![Mocha Colors](./images/mocha.jpg)
 ![Classic Style](./images/classic-style.jpg)
 ![Reslash Style](./images/reslash-style.jpg)
 
